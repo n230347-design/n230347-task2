@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TripAura</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!--<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">-->
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+    <a href="#home" class="logo">
+        <img src="C:\Users\sowja\Downloads\WhatsApp Image 2026-12-14 at 3.25.14 PM.jpeg" alt="Trip AURA Logo"><span>Trip AURA</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#plans">Holiday Plans</a></li>
+            <li><a href="#planner">Plan Your Trip</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="hero-label">DISCOVER THE BEAUTY OF INDIA</p>
+        <h1>Your Journey,<br>Our Passion.</h1>
+
+        <p class="hero-description">
+            Explore beautiful destinations, discover new cultures
+            and create unforgettable memories with every journey.
+        </p>
+        
+
+        <a href="#destinations" class="gold-button">Explore Destinations →</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1"
+        alt="Beautiful mountain lake">
+    </div>
+
+    <div class="about-content">
+        <p class="section-label">ABOUT OUR JOURNEY</p>
+        <h2>Discover More.<br>Experience More.</h2>
+
+        <p>
+            Travelling is more than visiting places. It is about
+            exploring cultures, discovering nature and creating
+            beautiful memories.
+        </p>
+
+        <p>
+            We help travellers discover destinations and find
+            holiday ideas that match their interests and budget.
+        </p>
+
+        <a href="#plans" class="text-link">Explore Holiday Plans →</a>
+    </div>
+</section>
+
+
+<!-- DESTINATIONS -->
+<section class="destinations section-padding" id="destinations">
+    <div class="section-heading">
+        <p class="section-label">EXPLORE INDIA</p>
+        <h2>Popular Destinations</h2>
+        <p>Discover the beauty and culture of incredible India.</p>
+    </div>
+
+    <div class="destination-grid">
+
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523" alt="Taj Mahal in Agra">
+            <div class="card-info">
+                <span>Uttar Pradesh</span>
+                <h3>Agra</h3>
+                <p>Experience the timeless beauty of the Taj Mahal.</p>
+                <button class="small-button destination-select" data-destination="Agra">Plan a Trip →</button>
+            </div>
+        </article>
+
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a" alt="Jaipur palace">
+            <div class="card-info">
+                <span>Rajasthan</span>
+                <h3>Jaipur</h3>
+                <p>Discover royal palaces, forts and colourful culture.</p>
+                <button class="small-button destination-select" data-destination="Jaipur">Plan a Trip →</button>
+            </div>
+        </article>
+
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944" alt="Kerala backwaters">
+            <div class="card-info">
+                <span>South India</span>
+                <h3>Kerala</h3>
+                <p>Relax among peaceful backwaters and green landscapes.</p>
+                <button class="small-button destination-select" data-destination="Kerala">Plan a Trip →</button>
+            </div>
+        </article>
+
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Mountain landscape">
+            <div class="card-info">
+                <span>Himalayas</span>
+                <h3>Ladakh</h3>
+                <p>Explore breathtaking mountains and beautiful lakes.</p>
+                <button class="small-button destination-select" data-destination="Ladakh">Plan a Trip →</button>
+            </div>
+        </article>
+
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2" alt="Goa beach">
+            <div class="card-info">
+                <span>Western India</span>
+                <h3>Goa</h3>
+                <p>Enjoy golden beaches and beautiful sunsets.</p>
+                <button class="small-button destination-select" data-destination="Goa">Plan a Trip →</button>
+            </div>
+        </article>
+
+        <article class="destination-card">
+            <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc" alt="Varanasi river ghats">
+            <div class="card-info">
+                <span>Uttar Pradesh</span>
+                <h3>Varanasi</h3>
+                <p>Experience ancient traditions beside the River Ganga.</p>
+                <button class="small-button destination-select" data-destination="Varanasi">Plan a Trip →</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- HOLIDAY PLANS -->
+<section class="plans section-padding" id="plans">
+    <div class="section-heading">
+        <p class="section-label">CHOOSE YOUR EXPERIENCE</p>
+        <h2>Holiday Plans</h2>
+        <p>Find a holiday that matches your travel style.</p>
+    </div>
+
+    <div class="plan-grid">
+
+        <article class="plan-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Summer beach holiday">
+            <div class="plan-info">
+                <span class="plan-tag">Seasonal Special</span>
+                <h3>Summer Holidays</h3>
+                <p>Enjoy school vacations, beach escapes and refreshing summer destinations.</p>
+                <button class="choose-button" data-plan="Summer Holidays">Choose Plan →</button>
+            </div>
+        </article>
+
+        <article class="plan-card">
+            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306" alt="Adventure trekking">
+            <div class="plan-info">
+                <span class="plan-tag">For Explorers</span>
+                <h3>Adventure Trips</h3>
+                <p>Experience trekking, camping, hiking and exciting outdoor activities.</p>
+                <button class="choose-button" data-plan="Adventure Trips">Choose Plan →</button>
+            </div>
+        </article>
+
+        <article class="plan-card">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300" alt="Family holiday">
+            <div class="plan-info">
+                <span class="plan-tag">Together Time</span>
+                <h3>Family Holidays</h3>
+                <p>Spend quality time with family through relaxing and memorable trips.</p>
+                <button class="choose-button" data-plan="Family Holidays">Choose Plan →</button>
+            </div>
+        </article>
+
+        <article class="plan-card">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac" alt="Friends group trip">
+            <div class="plan-info">
+                <span class="plan-tag">Group Special</span>
+                <h3>Friends Group Trips</h3>
+                <p>Make unforgettable memories with your friends on exciting group trips.</p>
+                <button class="choose-button" data-plan="Friends Group Trips">Choose Plan →</button>
+            </div>
+        </article>
+
+        <article class="plan-card">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d" alt="Luxury resort">
+            <div class="plan-info">
+                <span class="plan-tag">Premium Experience</span>
+                <h3>Luxury Escapes</h3>
+                <p>Discover premium stays, beautiful resorts and comfortable experiences.</p>
+                <button class="choose-button" data-plan="Luxury Escapes">Choose Plan →</button>
+            </div>
+        </article>
+
+        <article class="plan-card">
+            <img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc" alt="Spiritual travel">
+            <div class="plan-info">
+                <span class="plan-tag">Peaceful Journey</span>
+                <h3>Spiritual Tours</h3>
+                <p>Explore sacred places, temples, heritage and peaceful destinations.</p>
+                <button class="choose-button" data-plan="Spiritual Tours">Choose Plan →</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="why-us section-padding" id="features">
+    <div class="section-heading">
+        <p class="section-label">THE DIFFERENCE</p>
+        <h2>Why Choose Us?</h2>
+        <p>Thoughtful travel inspiration for memorable journeys.</p>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature">
+            <div class="feature-icon">✈</div>
+            <h3>Unique Destinations</h3>
+            <p>Discover interesting places across India.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">◇</div>
+            <h3>Personalised Ideas</h3>
+            <p>Explore holiday ideas based on your interests.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">♡</div>
+            <h3>Memorable Experiences</h3>
+            <p>Make every journey special and meaningful.</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- PLAN YOUR TRIP -->
+<section class="planner section-padding" id="planner">
+    <div class="section-heading">
+        <p class="section-label">YOUR JOURNEY STARTS HERE</p>
+        <h2>Plan Your Trip</h2>
+        <p>Enter your preferences and create your dream holiday idea.</p>
+    </div>
+
+    <form id="tripForm" class="trip-form">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label for="travellerName">Your Name *</label>
+                <input type="text" id="travellerName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="travellerEmail">Email Address *</label>
+                <input type="email" id="travellerEmail" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="destination">Choose Destination *</label>
+                <select id="destination" required>
+                    <option value="">Select destination</option>
+                    <option>Agra</option>
+                    <option>Jaipur</option>
+                    <option>Kerala</option>
+                    <option>Ladakh</option>
+                    <option>Goa</option>
+                    <option>Varanasi</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="holidayType">Holiday Type *</label>
+                <select id="holidayType" required>
+                    <option value="">Select holiday plan</option>
+                    <option>Summer Holidays</option>
+                    <option>Adventure Trips</option>
+                    <option>Family Holidays</option>
+                    <option>Friends Group Trips</option>
+                    <option>Luxury Escapes</option>
+                    <option>Spiritual Tours</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="travelDate">Travel Date *</label>
+                <input type="date" id="travelDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="travellers">Number of Travellers *</label>
+                <input type="number" id="travellers" min="1" max="100" placeholder="Example: 4" required>
+            </div>
+
+            <div class="form-group">
+                <label for="budget">Your Budget (per person)</label>
+                <select id="budget">
+                    <option value="">Select budget</option>
+                    <option>Below ₹5,000</option>
+                    <option>₹5,000 - ₹10,000</option>
+                    <option>₹10,000 - ₹25,000</option>
+                    <option>₹25,000 - ₹50,000</option>
+                    <option>Above ₹50,000</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="duration">Trip Duration</label>
+                <select id="duration">
+                    <option value="">Select duration</option>
+                    <option>1 - 2 Days</option>
+                    <option>3 - 5 Days</option>
+                    <option>6 - 7 Days</option>
+                    <option>More than 7 Days</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="form-group">
+            <label for="requirements">Additional Requirements</label>
+            <textarea id="requirements" rows="4" placeholder="Tell us more about your dream trip..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-button">Create My Trip Plan →</button>
+
+        <div id="tripResult" class="trip-result" aria-live="polite"></div>
+
+    </form>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Trip <span>AURA</span></h2>
+            <p>
+                Discover beautiful destinations, explore new cultures
+                and create memories that last forever.
+            </p>
+            <p class="footer-tagline">
+                Where Every Journey Becomes a Beautiful Story.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#destinations">Destinations</a>
+            <a href="#plans">Holiday Plans</a>
+            <a href="#planner">Plan Your Trip</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Holiday Plans</h3>
+            <a href="#plans">Summer Holidays</a>
+            <a href="#plans">Adventure Trips</a>
+            <a href="#plans">Family Holidays</a>
+            <a href="#plans">Friends Group Trips</a>
+            <a href="#plans">Luxury Escapes</a>
+            <a href="#plans">Spiritual Tours</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Details</h3>
+            <p><strong>Name:</strong> Sowjanya</p>
+            <p><strong>Email:</strong>
+                <a href="mailto:n230347@rguktn.ac.in">n230347@rguktn.ac.in</a>
+            </p>
+            <p><strong>Location:</strong> India</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span id="year"></span> Trip AURA. All Rights Reserved.</p>
+        <p>Designed with care for beautiful journeys.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
